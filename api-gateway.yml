@@ -10,7 +10,7 @@ spring:
             allowedOrigins:
               - "http://localhost:5173"
               - "http://localhost:30080"
-              - "${FRONTEND_URL:https://your-vercel-app.vercel.app}"
+              - "${FRONTEND_URL}"
             allowedMethods:
               - GET
               - POST
