@@ -11,6 +11,8 @@ spring:
               - "http://localhost:5173"
               - "http://localhost:30080"
               - "${FRONTEND_URL}"
+              - "https://nishat-bissi-ojuxjeg51-mrahmedabdullahs-projects.vercel.app/"
+              - "https://nishat-bissi.vercel.app/"
             allowedMethods:
               - GET
               - POST
