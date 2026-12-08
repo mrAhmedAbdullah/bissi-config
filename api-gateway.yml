@@ -13,6 +13,7 @@ spring:
               - "${FRONTEND_URL}"
               - "https://nishat-bissi-ojuxjeg51-mrahmedabdullahs-projects.vercel.app/"
               - "https://nishat-bissi.vercel.app/"
+              - "https://nishat-bissi-iv7rxzt7w-mrahmedabdullahs-projects.vercel.app/"
             allowedMethods:
               - GET
               - POST
