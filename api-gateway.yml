@@ -4,16 +4,14 @@ server:
 spring:
   cloud:
     gateway:
+      default-filters:
+        - DedupeResponseHeader=Access-Control-Allow-Credentials Access-Control-Allow-Origin
       globalcors:
         cors-configurations:
           '[/**]':
             allowedOrigins:
               - "http://localhost:5173"
-              - "http://localhost:30080"
-              - "${FRONTEND_URL}"
-              - "https://nishat-bissi-ojuxjeg51-mrahmedabdullahs-projects.vercel.app/"
-              - "https://nishat-bissi.vercel.app/"
-              - "https://nishat-bissi-iv7rxzt7w-mrahmedabdullahs-projects.vercel.app/"
+              - "https://nishat-bissi.vercel.app"
             allowedMethods:
               - GET
               - POST
@@ -25,10 +23,10 @@ spring:
             allowCredentials: true
       routes:
         - id: bissi-core-service
-          uri: ${CORE_SERVICE_URL:http://localhost:8081}
+          uri: ${CORE_SERVICE_URL}
           predicates:
             - Path=/api/v1/auth/**,/api/v1/users/**,/api/v1/diaries/**,/api/v1/transactions/**
         - id: bissi-audit-service
-          uri: ${AUDIT_SERVICE_URL:http://localhost:8082}
+          uri: ${AUDIT_SERVICE_URL}
           predicates:
             - Path=/api/v1/audits/**
