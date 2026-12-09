@@ -9,9 +9,9 @@ spring:
       globalcors:
         cors-configurations:
           '[/**]':
-            allowedOrigins:
-              - "http://localhost:5173"
-              - "https://nishat-bissi.vercel.app"
+            allowedOrigins: "*"
+              # - "http://localhost:5173"
+              # - "https://nishat-bissi.vercel.app"
             allowedMethods:
               - GET
               - POST
