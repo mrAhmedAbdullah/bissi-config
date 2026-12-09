@@ -5,13 +5,14 @@ spring:
   cloud:
     gateway:
       default-filters:
-        - DedupeResponseHeader= Access-Control-Allow-Origin
+        - DedupeResponseHeader=Access-Control-Allow-Credentials Access-Control-Allow-Origin
       globalcors:
+        add-to-simple-url-handler-mapping: true
         cors-configurations:
           '[/**]':
-            allowedOrigins: "*"
-              # - "http://localhost:5173"
-              # - "https://nishat-bissi.vercel.app"
+            allowedOrigins:
+              - "http://localhost:5173"
+              - "https://nishat-bissi.vercel.app"
             allowedMethods:
               - GET
               - POST
