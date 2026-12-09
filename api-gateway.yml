@@ -10,9 +10,9 @@ spring:
         add-to-simple-url-handler-mapping: true
         cors-configurations:
           '[/**]':
-            allowedOrigins:
-              - "http://localhost:5173"
-              - "https://nishat-bissi.vercel.app"
+            allowedOriginsPatterns:
+              - "http://localhost:*"
+              - "https://*.vercel.app"
             allowedMethods:
               - GET
               - POST
